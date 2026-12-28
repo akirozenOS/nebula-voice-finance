@@ -1,0 +1,30 @@
+# Gradle e compilacao
+.gradle/
+build/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Configuracoes locais e segredos
+.env
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+audio-service/.venv/
+.venv/
+
+# Modelos locais e arquivos de audio de teste
+*.gguf
+*.wav
+*.mp3
+*.m4a
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
